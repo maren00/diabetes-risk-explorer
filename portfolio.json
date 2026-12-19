@@ -1,0 +1,17 @@
+{
+  "title": "Diabetes Risk Explorer",
+  "slug": "diabetes-risk-explorer",
+  "tagline": "Streamlit app and SHAP explanations for a diabetes classifier, checked against a two-threshold rule",
+  "category": "Machine Learning",
+  "tags": ["explainability", "imbalanced classification", "data visualization", "model evaluation", "health data"],
+  "tech": ["Python", "pandas", "scikit-learn", "LightGBM", "SHAP", "Streamlit", "Plotly", "pytest"],
+  "highlights": [
+    "Two thresholds on HbA1c and glucose match the model's 96% accuracy on 12,650 test records",
+    "LightGBM reaches a PR-AUC of 0.888, which falls to 0.341 without HbA1c and glucose",
+    "Interactive app that scores a profile and explains the result with SHAP values"
+  ],
+  "hero_image": "assets/app_predict.png",
+  "year": 2023,
+  "team_size": 2,
+  "featured": false
+}
